@@ -1,0 +1,203 @@
+<?xml version="1.0" ?>
+<mxfile host="app.diagrams.net" modified="2025-11-15T00:00:00.000Z" agent="Matching Engine Designer" version="21.0.0" type="device">
+  <diagram name="Matching Engine Architecture" id="matching-engine">
+    <mxGraphModel dx="1422" dy="790" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="&lt;b style=&quot;font-size:18px&quot;&gt;Explainable Matching Engine System Architecture&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="600" y="10" width="400" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="layer1_label" value="&lt;b&gt;LAYER 1: DATA COLLECTION&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4A90E2;strokeColor=#357ABD;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="50" width="1500" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="onboarding" value="&lt;b&gt;Onboarding Questions&lt;/b&gt;&lt;br&gt;• Core Values (8Q)&lt;br&gt;• Personality (10Q)&lt;br&gt;• Interests (7Q)&lt;br&gt;Total: 25 questions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#01579B;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="70" y="90" width="200" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="match_feedback" value="&lt;b&gt;Match Feedback&lt;/b&gt;&lt;br&gt;• Rejection reasons&lt;br&gt;• Follow-up questions&lt;br&gt;• Pattern extraction&lt;br&gt;• GenAI analysis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#01579B;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="320" y="90" width="200" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="post_date" value="&lt;b&gt;Post-Date Feedback&lt;/b&gt;&lt;br&gt;• Overall rating (1-5)&lt;br&gt;• Chemistry score&lt;br&gt;• Value alignment&lt;br&gt;• Surprise factors" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1F5FE;strokeColor=#01579B;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="570" y="90" width="200" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="genai_enhance" value="&lt;b&gt;GenAI Enhancement&lt;/b&gt;&lt;br&gt;• Sentiment analysis&lt;br&gt;• Pattern recognition&lt;br&gt;• Hidden preference extraction" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#B2DFDB;strokeColor=#00695C;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="820" y="90" width="200" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="layer2_label" value="&lt;b&gt;LAYER 2: FEATURE ENGINEERING&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#7B68EE;strokeColor=#5D4BA8;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="230" width="1500" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="explicit_features" value="&lt;b&gt;Explicit Features&lt;/b&gt;&lt;br&gt;• Demographics&lt;br&gt;• Core values&lt;br&gt;• Personality scores&lt;br&gt;• Interest vectors" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="70" y="270" width="200" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="derived_features" value="&lt;b&gt;Derived Features&lt;/b&gt;&lt;br&gt;• Compatibility scores&lt;br&gt;• Lifestyle alignment&lt;br&gt;• Interest overlap&lt;br&gt;• Personality complement" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="320" y="270" width="200" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="behavioral_features" value="&lt;b&gt;Behavioral Features&lt;/b&gt;&lt;br&gt;• Selectivity rate&lt;br&gt;• Response patterns&lt;br&gt;• Deal-breaker strictness&lt;br&gt;• Historical success" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="570" y="270" width="200" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="embeddings" value="&lt;b&gt;Learned Embeddings&lt;/b&gt;&lt;br&gt;• User embeddings (128d)&lt;br&gt;• Preference embeddings&lt;br&gt;• Collaborative signals" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E5F5;strokeColor=#6A1B9A;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="820" y="270" width="200" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="feature_store" value="&lt;b&gt;Feature Store&lt;/b&gt;&lt;br&gt;(Feast / Tecton)&lt;br&gt;Real-time + Batch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F57F17;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="270" width="180" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="layer3_label" value="&lt;b&gt;LAYER 3: MULTI-MODEL MATCHING ENGINE&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF9800;strokeColor=#E65100;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="390" width="1500" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="stage1" value="&lt;b&gt;Stage 1: Candidate Generation&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Hard constraints filter&lt;br&gt;• Vector similarity (FAISS)&lt;br&gt;• 10k → 500 candidates" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="70" y="430" width="280" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="stage2" value="&lt;b&gt;Stage 2: Ranking Ensemble&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE082;strokeColor=#F57C00;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="430" width="240" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="xgboost" value="XGBoost&lt;br&gt;(40% weight)&lt;br&gt;Non-linear features" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="400" y="465" width="110" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="ncf" value="Neural CF&lt;br&gt;(25% weight)&lt;br&gt;Collaborative" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="515" y="465" width="110" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="dnn" value="DNN Twin-Tower&lt;br&gt;(20% weight)&lt;br&gt;Content-based" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="400" y="535" width="110" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="preference" value="Preference Model&lt;br&gt;(15% weight)&lt;br&gt;Pairwise ranking" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="515" y="535" width="110" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="stage3" value="&lt;b&gt;Stage 3: Calibration&lt;/b&gt;&lt;br&gt;&lt;br&gt;• Isotonic regression&lt;br&gt;• Platt scaling&lt;br&gt;• 50 → Top 10-20 matches" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="690" y="430" width="260" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="model_store" value="&lt;b&gt;Model Registry&lt;/b&gt;&lt;br&gt;(MLflow)&lt;br&gt;Version control" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F57F17;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="430" width="180" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="layer4_label" value="&lt;b&gt;LAYER 4: EXPLAINABILITY ENGINE&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66BB6A;strokeColor=#388E3C;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="620" width="1500" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="shap" value="&lt;b&gt;SHAP Analysis&lt;/b&gt;&lt;br&gt;• Feature importance&lt;br&gt;• Contribution scores&lt;br&gt;• +/- factors" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="150" y="660" width="220" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="nlg" value="&lt;b&gt;Natural Language Generation&lt;/b&gt;&lt;br&gt;• Template-based&lt;br&gt;• GenAI personalization&lt;br&gt;• Match narrative" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="420" y="660" width="220" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="comparative" value="&lt;b&gt;Comparative Analysis&lt;/b&gt;&lt;br&gt;• Percentile rankings&lt;br&gt;• &quot;Why this match?&quot;&lt;br&gt;• Score breakdown" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="690" y="660" width="220" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="output" value="&lt;b&gt;USER INTERFACE&lt;/b&gt;&lt;br&gt;&lt;br&gt;Match Card: [Name, Photo]&lt;br&gt;Success Probability: 78%&lt;br&gt;Explanation: &quot;You both love hiking...&quot;&lt;br&gt;Why this score: ✅ Family goals (+12%), ✅ Interests (+10%)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#BBDEFB;strokeColor=#1976D2;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="780" width="700" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="layer6_label" value="&lt;b&gt;LAYER 5: CONTINUOUS LEARNING &amp; FEEDBACK LOOP&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EC407A;strokeColor=#C2185B;fontColor=#FFFFFF;fontSize=14;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="900" width="1500" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="online_learning" value="&lt;b&gt;Online Learning&lt;/b&gt;&lt;br&gt;• Real-time updates&lt;br&gt;• Preference embeddings&lt;br&gt;• Contextual bandits" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#AD1457;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="100" y="940" width="220" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="ab_testing" value="&lt;b&gt;A/B Testing&lt;/b&gt;&lt;br&gt;• Model validation&lt;br&gt;• Feature experiments&lt;br&gt;• Success metrics" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#AD1457;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="370" y="940" width="220" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="batch_training" value="&lt;b&gt;Batch Re-training&lt;/b&gt;&lt;br&gt;• Weekly: Embeddings&lt;br&gt;• Monthly: Full ensemble&lt;br&gt;• Pipeline optimization" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#AD1457;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="640" y="940" width="220" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="monitoring" value="&lt;b&gt;Monitoring &amp; Drift&lt;/b&gt;&lt;br&gt;• Model performance&lt;br&gt;• Bias detection&lt;br&gt;• Calibration tracking" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#AD1457;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="910" y="940" width="220" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1000" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#0288D1;" edge="1" parent="1" source="onboarding" target="explicit_features">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1001" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#0288D1;" edge="1" parent="1" source="onboarding" target="derived_features">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1002" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#0288D1;" edge="1" parent="1" source="onboarding" target="behavioral_features">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1003" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#0288D1;" edge="1" parent="1" source="match_feedback" target="explicit_features">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1004" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#0288D1;" edge="1" parent="1" source="match_feedback" target="derived_features">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1005" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#0288D1;" edge="1" parent="1" source="match_feedback" target="behavioral_features">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1006" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#0288D1;" edge="1" parent="1" source="post_date" target="explicit_features">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1007" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#0288D1;" edge="1" parent="1" source="post_date" target="derived_features">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1008" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#0288D1;" edge="1" parent="1" source="post_date" target="behavioral_features">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1009" value="Insights" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#00897B;" edge="1" parent="1" source="genai_enhance" target="behavioral_features">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1010" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#7B1FA2;" edge="1" parent="1" source="explicit_features" target="feature_store">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1011" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#7B1FA2;" edge="1" parent="1" source="derived_features" target="feature_store">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1012" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#7B1FA2;" edge="1" parent="1" source="behavioral_features" target="feature_store">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1013" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#7B1FA2;" edge="1" parent="1" source="embeddings" target="feature_store">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1014" value="Features" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#F57C00;" edge="1" parent="1" source="feature_store" target="stage1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1015" value="500 candidates" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#F57C00;" edge="1" parent="1" source="stage1" target="stage2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1016" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#F57C00;" edge="1" parent="1" source="xgboost" target="stage3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1017" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#F57C00;" edge="1" parent="1" source="ncf" target="stage3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1018" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#F57C00;" edge="1" parent="1" source="dnn" target="stage3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1019" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#F57C00;" edge="1" parent="1" source="preference" target="stage3">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1020" value="Scores + Models" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#43A047;" edge="1" parent="1" source="stage3" target="shap">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1021" value="Feature importance" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#43A047;" edge="1" parent="1" source="shap" target="nlg">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1022" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#43A047;" edge="1" parent="1" source="nlg" target="comparative">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1023" value="Explained matches" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#1976D2;" edge="1" parent="1" source="comparative" target="output">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1024" value="User decisions" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=3;strokeColor=#D32F2F;dashed=1;" edge="1" parent="1" source="output" target="match_feedback">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1025" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#C2185B;" edge="1" parent="1" source="match_feedback" target="online_learning">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1026" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#C2185B;" edge="1" parent="1" source="match_feedback" target="ab_testing">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1027" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#C2185B;" edge="1" parent="1" source="match_feedback" target="batch_training">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1028" value="New models" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#C2185B;dashed=1;" edge="1" parent="1" source="batch_training" target="model_store">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge1029" value="Deploy" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeWidth=2;strokeColor=#C2185B;dashed=1;" edge="1" parent="1" source="model_store" target="stage2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="db_storage" value="&lt;b&gt;Data Storage&lt;/b&gt;&lt;br&gt;• PostgreSQL (profiles)&lt;br&gt;• Vector DB (embeddings)&lt;br&gt;• Time-series (events)&lt;br&gt;• Data lake" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF9C4;strokeColor=#F57F17;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="300" width="180" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="infrastructure" value="&lt;b&gt;Infrastructure&lt;/b&gt;&lt;br&gt;• FastAPI serving&lt;br&gt;• Redis cache&lt;br&gt;• Kubernetes&lt;br&gt;• Airflow pipeline" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0E0E0;strokeColor=#616161;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="450" width="180" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="metrics" value="&lt;b&gt;Success Metrics&lt;/b&gt;&lt;br&gt;• Accept rate: &gt;30%&lt;br&gt;• Date completion: &gt;60%&lt;br&gt;• Satisfaction: &gt;4.0&lt;br&gt;• Calibration error: &lt;5%" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#C8E6C9;strokeColor=#388E3C;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="750" width="180" height="120" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
